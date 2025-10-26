@@ -1,0 +1,8 @@
+Flask
+werkzeug
+gunicorn
+torch
+opencv-python
+easyocr
+ultralytics
+hydra-core
