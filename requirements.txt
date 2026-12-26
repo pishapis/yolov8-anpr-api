@@ -1,8 +1,6 @@
-Flask
-werkzeug
-gunicorn
-torch
-opencv-python
-easyocr
-ultralytics
-hydra-core
+easyocr==1.7.2
+flask==3.1.3
+gunicorn==27.0.1; sys_platform != "win32"
+omegaconf==2.4.0  # needed by models trained with early YOLOv8 releases
+opencv-python==5.1.0.95
+ultralytics==8.4.260
