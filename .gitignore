@@ -162,3 +162,5 @@ monitoring/
 *.key
 *.crt
 *.cert
+# Images used in the README
+!docs/*.jpg
